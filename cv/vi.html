@@ -28,6 +28,14 @@
   <section>
     <h2>Kinh nghiệm</h2>
     <div class="entry">
+      <div class="entry-heading"><span>Upwork</span><span class="location">Từ xa</span></div>
+      <div class="entry-subheading"><span>Kỹ sư Generative AI, Freelance</span><time>01/2026 - Hiện tại</time></div>
+      <ul>
+        <li>Xây hệ thống agent xử lý yêu cầu qua Securus để gửi tin nhắn và hình ảnh cho người đang thụ án.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
       <div class="entry-heading"><span>LOGINEX Technology</span><span class="location">Từ xa</span></div>
       <div class="entry-subheading"><span>Kỹ sư AI</span><time>2026 - Hiện tại</time></div>
       <ul>
@@ -41,7 +49,7 @@
       <div class="entry-subheading"><span>Kỹ sư Gen AI</span><time>03/2025 - 07/2026</time></div>
       <ul>
         <li>Xây dựng dịch vụ production bằng FastAPI, Celery và React cho vận hành công trường, kết nối luồng CCTV, tài liệu và công cụ quy trình qua API có xác thực và môi trường Docker.</li>
-        <li>Phát triển hệ sinh thái Slack và Jira agent có tool action, bộ nhớ dài hạn và bước duyệt human-in-the-loop, giảm khoảng 70% thời gian tạo và theo dõi công việc.</li>
+        <li>Phát triển Slack và Jira agent có trạng thái trên LangGraph với tool calling, bộ nhớ dài hạn, guardrails và bước duyệt human-in-the-loop, theo dõi bằng LangSmith; giảm khoảng 70% thời gian tạo và theo dõi công việc.</li>
         <li>Thiết kế hệ thống truy xuất CCTV end-to-end: ingest và chia video, tạo embedding, lập chỉ mục trong ChromaDB, rồi ánh xạ truy vấn ngôn ngữ tự nhiên thành đoạn thời gian có bộ lọc camera và khoảng ngày.</li>
         <li>Triển khai RAG doanh nghiệp và pipeline document intelligence bằng Elasticsearch và PostgreSQL; tích hợp OCR chữ viết tay tùy chỉnh, đạt khoảng 90% độ chính xác trên biểu mẫu công trường phức tạp.</li>
         <li>Tích hợp WhisperX cho phiên âm và căn chỉnh âm thanh, giảm khoảng 40% lỗi phiên âm trong workflow xử lý media vận hành.</li>
@@ -57,25 +65,6 @@
       <ul>
         <li>Kiến trúc prototype khám phá tài liệu học thuật, lập chỉ mục kho văn bản lớn và kết hợp truy hồi vector ngữ nghĩa với RAG cho câu hỏi khoa học phức tạp.</li>
         <li>So sánh kết quả ngữ nghĩa với baseline từ khóa và ghi lại các trade-off về chất lượng truy hồi cùng khả năng bảo trì cho đội sản phẩm phân tán.</li>
-      </ul>
-    </div>
-
-    <div class="entry">
-      <div class="entry-heading"><span>FPT Digital</span><span class="location">TP. Hồ Chí Minh</span></div>
-      <div class="entry-subheading"><span>Thực tập sinh Kỹ sư AI, toàn thời gian</span><time>01/2025 - 03/2025</time></div>
-      <ul>
-        <li>Chuyển yêu cầu stakeholder thành trợ lý RAG nội bộ giúp nhân viên truy xuất tri thức và lặp lại chất lượng câu trả lời theo phản hồi vận hành.</li>
-        <li>Nghiên cứu và prototype workflow AI doanh nghiệp, phối hợp cùng đội kỹ thuật và các bên nghiệp vụ.</li>
-      </ul>
-    </div>
-
-    <div class="entry">
-      <div class="entry-heading"><span>Công ty Cổ phần IVS</span><span class="location">TP. Hồ Chí Minh</span></div>
-      <div class="entry-subheading"><span>Thực tập sinh Kỹ sư AI, hybrid</span><time>07/2023 - 08/2024</time></div>
-      <ul>
-        <li>Thu thập, làm sạch và tiền xử lý tập văn bản y khoa tiếng Việt quy mô lớn phục vụ huấn luyện và đánh giá mô hình.</li>
-        <li>Fine-tune Vistral, PhoGPT, Llama 2 và SeaLLM bằng LoRA/QLoRA để phát triển trợ lý y khoa chuyên biệt.</li>
-        <li>Huấn luyện và đánh giá mô hình BERT đạt 83% accuracy trên 23 lớp y khoa.</li>
       </ul>
     </div>
 
@@ -98,6 +87,7 @@
     <h2>Dự án tiêu biểu</h2>
     <div class="compact">
       <p><a class="project-title" href="https://link.springer.com/chapter/10.1007/978-3-031-90194-2_34">Tối ưu Fine-tuning LLM Y khoa</a> — Tối ưu LLaMa2-7B cho hỏi đáp y khoa bằng QLoRA; đạt BERTScore F1 0,841 so với Gemini 0,849 và GPT 0,855, đồng thời giữ kích thước nhỏ và thời gian fine-tune nhanh hơn.</p>
+      <p><span class="project-title">Trợ lý Y khoa Tiếng Việt</span> — Chuẩn bị tập văn bản y khoa tiếng Việt quy mô lớn, fine-tune Vistral, PhoGPT, Llama 2 và SeaLLM bằng LoRA/QLoRA cho trợ lý y khoa chuyên biệt; huấn luyện mô hình BERT đạt 83% accuracy trên 23 lớp y khoa.</p>
       <p><a class="project-title" href="https://github.com/MidoriyaHero/gas-store-app">ERP Vận hành Cửa hàng Gas</a> — Phát triển FastAPI/PostgreSQL API, web React và Expo Android offline-first với JWT hai chế độ, backend RBAC, SQLite outbox sync idempotent, công nợ theo đơn, kho, kiểm kê vỏ, Docker Compose và CI.</p>
       <p><span class="project-title">Nền tảng Mental Health RAG</span> — Xây trải nghiệm truy xuất full-stack với React, LangChain, FastAPI và Elasticsearch, trả lời câu hỏi sức khỏe tinh thần từ kho tri thức đã lập chỉ mục.</p>
       <p><span class="project-title">Đồ án Kỹ thuật Y sinh HI-CARD</span> — Phát triển sản phẩm chăm sóc sức khỏe với backend Python và giao diện thông tin đồng hành.</p>
@@ -115,10 +105,10 @@
 
   <section class="skills">
     <h2>Kỹ năng chuyên môn</h2>
-    <p><strong>AI ứng dụng:</strong> Kiến trúc RAG, AI agent, LLM fine-tuning, LoRA/QLoRA, đánh giá truy hồi, prompt engineering, OCR, WhisperX, document intelligence.</p>
+    <p><strong>AI ứng dụng:</strong> LangGraph, LangChain, LangSmith, API OpenAI / Anthropic / Gemini, kiến trúc RAG, AI agent, LLM fine-tuning, LoRA/QLoRA, đánh giá truy hồi, prompt engineering, OCR, WhisperX, document intelligence.</p>
     <p><strong>Thị giác máy tính:</strong> YOLO, SAM, Qwen-VL, OpenCV, U-Net, ResNet, pipeline video RTSP.</p>
     <p><strong>Phần mềm và dữ liệu:</strong> Python, FastAPI, Django, React, TypeScript, PostgreSQL, MongoDB, Elasticsearch, ChromaDB, Celery, REST API.</p>
-    <p><strong>Hạ tầng:</strong> PyTorch, Hugging Face, Ray Serve, vLLM, ONNX, Docker, Git.</p>
+    <p><strong>Hạ tầng:</strong> PyTorch, Hugging Face, Ray Serve, vLLM, ONNX, Docker, AWS (EC2, S3), Git.</p>
   </section>
 
   <section class="skills">
